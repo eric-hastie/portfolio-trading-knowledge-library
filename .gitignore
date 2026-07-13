@@ -1,0 +1,36 @@
+# ── NEVER publish raw or derived data (privacy guarantee) ──
+# Screenshots / media
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.srt
+
+# Extracted / structured data
+*.jsonl
+*.csv
+
+# Scraped + merged datasets
+set*.json
+*_merged.json
+*_dataset*.json
+*_with_media.json
+media_index.json
+my_levels.json
+
+# Transcripts
+*.en.txt
+*_transcript*.txt
+
+# Environments / caches / OS
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
