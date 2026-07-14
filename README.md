@@ -35,7 +35,7 @@ because every answer traced back to a cited source.
 
 ## Why this is here
 
-I'm an **enterprise account executive**, not an engineer 🙂 - I'm sharing this because
+I'm an **Account Executive**, not an engineer 🙂 - I'm sharing this because
 the project is a clean demonstration of how I work a problem:
 
 - **Discovery first.** A vague ask ("make this useful") became three concrete
